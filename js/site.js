@@ -9,7 +9,7 @@
 // ---------- Starter content (fallback / seed) ----------
 const SEED = {
   settings: {
-    bookingBadge: "NOW BOOKING Q4 2026",
+    bookingBadge: "NOW BOOKING Q1 2027",
     calendlyUrl: "https://calendly.com/blondebalance/30min",
     contactEmail: "Tanya@blondebalance.com",
     heroEyebrow: "UGC CREATOR + PAID ADS SPECIALIST \u2022 SCOTTSDALE, AZ",
@@ -19,8 +19,8 @@ const SEED = {
     heroImageUrl: "",
     aboutEyebrow: "HI, I'M TANYA",
     aboutHeadline: "UGC Creator + Paid Ads Strategist",
-    aboutBio: "I'm Tanya \u2014 the creator behind Blonde Balance. I make UGC that feels like a friend's recommendation and performs like paid media, from my home in Scottsdale, Arizona. Brands come to me for content that looks native in the feed and holds up in the ad account: hook-led, honest, and filmed like real life because it is.",
-    aboutBullets: ["50+ brand partners across beauty, home, wellness and tech", "500+ ad creatives produced for paid and organic", "Talking-to-camera, voiceover, lifestyle and b-roll formats", "48-hour average turnaround", "Dog mom to Beowulf, my Pomsky \u2014 pet content available"],
+    aboutBio: "I'm Tanya, a full time UGC creator. I make UGC that feels like a friend's recommendation and performs like paid media, from my home in Scottsdale, Arizona. Brands come to me for content that looks native in the feed and holds up in the ad account: hook-led, honest, and filmed like real life because it is.",
+    aboutBullets: ["100+ brand partners across beauty, home, wellness and tech", "500+ ad creatives produced for paid and organic", "Talking-to-camera, voiceover, lifestyle and b-roll formats", "48-hour average turnaround", "Dog mom to Beowulf, my Pomsky \u2014 pet content available"],
     aboutImageUrl: "",
     ctaHeadlineInk: "Ready to create content that",
     ctaHeadlineRose: "converts?",
@@ -33,7 +33,7 @@ const SEED = {
       { value: "9.78%", label: "TOP CTR" }
     ],
     adResults: [
-      { value: "$500K+", title: "Campaign scale", sub: "50+ brands, 500+ creatives produced" },
+      { value: "$500K+", title: "Campaign scale", sub: "100+ brands, 500+ creatives produced" },
       { value: "2.85x", title: "Top performer", sub: "Top ROAS across paid campaigns" },
       { value: "$52K+", title: "E-commerce profit", sub: "Revenue driven from UGC creative" },
       { value: "$20K+", title: "Organic week", sub: "Best single organic revenue week" },
@@ -55,7 +55,7 @@ const SEED = {
     processSteps: [
       { title: "Get familiar", text: "We align on your content goals and strategy." },
       { title: "Brainstorm", text: "Concepts drafted from your brief or my expertise." },
-      { title: "Filming", text: "Content filmed and sent for approval, 3\u201310 biz days." },
+      { title: "Filming", text: "Content filmed and sent for approval in 48 hours." },
       { title: "Launch", text: "One revision round included. Let's plan the next one." }
     ]
   },
